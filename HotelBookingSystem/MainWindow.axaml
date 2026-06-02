@@ -10,6 +10,20 @@
 		<StackPanel Orientation="Horizontal" Margin="10">
 			<Label>Введите имя: </Label>
 			<TextBox Name="NameTb" Width="150"></TextBox>
+
+		</StackPanel>
+
+		<StackPanel Orientation="Horizontal" Margin="10">
+			<Label>Выберите пол: </Label>
+			<ComboBox Name="GenderCb" Width="150">
+				<ComboBoxItem>Женский</ComboBoxItem>
+				<ComboBoxItem>Мужской</ComboBoxItem>
+			</ComboBox>
+		</StackPanel>
+
+		<StackPanel Orientation="Horizontal" Margin="10">
+			<Label>Выберите пол 2: </Label>
+			<ComboBox Name="GenderTwoCb" Width="150"></ComboBox>
 		</StackPanel>
 
 		<StackPanel Orientation="Horizontal" Margin="10">
@@ -26,8 +40,13 @@
 			<Label>Введите дату выезда: </Label>
 			<DatePicker Name="DateOutDP" Width="150"></DatePicker>
 		</StackPanel>
-		<Label>Стоимость за сутки: 4500 (без скидок)</Label>
 
+		<StackPanel Orientation="Horizontal" Margin="10">
+			<Label>Наличие завтрака: </Label>
+			<RadioButton Margin="5 -4" Name="YesBrkfstRb">С завтраком</RadioButton>
+			<RadioButton Margin=" 5 -4" Name="NoBrkfstRb">Без завтрака</RadioButton>
+		</StackPanel>
+		<Label>Стоимость за сутки: 4500 (без скидок)</Label>
 		<Button Margin="10" Name="ReadyBt" Click="ReadyBt_Click">Подтвердить</Button>
 
 		<Label Name="ItogLb"></Label>
